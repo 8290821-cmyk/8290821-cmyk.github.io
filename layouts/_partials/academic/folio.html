@@ -1,0 +1,45 @@
+{{ $current := . }}
+{{ range $i, $case := site.Data.folio }}
+{{ if eq (site.GetPage .path).RelPermalink $current.RelPermalink }}
+<article class="folio">
+  <a class="back-link" href="{{ "/" | relURL }}#projects">← Design projects</a>
+  <header class="folio-intro">
+    <div><small>{{ printf "%02d" (add $i 1) }} / {{ .time }}</small>
+    <h1>{{ .name }}</h1><p class="keywords">{{ .tags }}</p></div>
+    <div><h2>Concept</h2><p>{{ .concept }}</p></div>
+  </header>
+  <img class="folio-cover" src="{{ printf "folio/%s.webp" .cover | relURL }}" alt="{{ .name }} project artwork">
+  <div class="project-resources">
+    {{ range $current.Params.links }}<a class="pill" href="{{ .url }}">{{ .name }} ↗</a>{{ end }}
+    {{ with $current.Params.paper }}
+      {{ range where site.Data.academic.papers "slug" . }}
+        {{ range .links }}<a class="pill" href="{{ .url }}">{{ .name }} ↗</a>{{ end }}
+        <a class="back-link" href="{{ "/" | relURL }}#publications">Research index</a>
+      {{ end }}
+    {{ end }}
+  </div>
+  {{ range $j, $chapter := .chapters }}
+    <section>
+      <div class="chapter"><h2><small>{{ printf "%02d" (add $j 1) }}</small>{{ .title }}</h2><p>{{ .body }}</p></div>
+      {{ if .page }}
+        <a class="board" href="{{ printf "folio/%d.webp" (int .page) | relURL }}" target="_blank" rel="noopener">
+          <img loading="lazy" width="2400" height="900" src="{{ printf "folio/%d-sm.webp" (int .page) | relURL }}" alt="{{ $case.name }} — {{ .title }}">
+          <span>View full size ↗</span>
+        </a>
+      {{ else }}
+        <a class="board" href="{{ printf "uploads/%s.png" .image | relURL }}"><img loading="lazy" src="{{ printf "uploads/%s.png" .image | relURL }}" alt="{{ .title }}"><span>View full size ↗</span></a>
+      {{ end }}
+    </section>
+  {{ end }}
+  {{ if $current.Params.tiny }}<div class="project-body">{{ $current.Content }}</div>{{ end }}
+  {{ with $current.Params.paper }}
+    {{ range where site.Data.academic.papers "slug" . }}
+      <section><h2>{{ .title }}</h2><p>{{ .meta }} · {{ .status }}</p><p>{{ .org }}</p>
+      {{ range after 1 .sections }}<div class="chapter"><h2>{{ index . 0 }}</h2><p>{{ index . 1 }}</p></div>{{ end }}</section>
+    {{ end }}
+  {{ end }}
+  {{ $next := index site.Data.folio (mod (add $i 1) (len site.Data.folio)) }}
+  <footer class="paper-footer"><a class="back-link" href="{{ "/" | relURL }}#projects">All projects</a><a class="back-link" href="{{ (site.GetPage $next.path).RelPermalink }}">Next / {{ $next.name }} →</a></footer>
+</article>
+{{ end }}
+{{ end }}

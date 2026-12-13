@@ -1,7 +1,7 @@
 ---
 type: academic
 layout: project
-title: Her care
+title: Her Care
 date: 2024-10-04
 # 重点：在这里加上这一行
 share: false  

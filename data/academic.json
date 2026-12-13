@@ -32,8 +32,8 @@
     {
       "id": "4477:54",
       "title": "Visible Self-Repair in Conversational AI Agents",
-      "status": "SUBMITTED TO CHI 2027",
-      "meta": "City University of Hong Kong · Jun–Sep 2026 · Co-first author",
+      "status": "IN PREPARATION · IJHCI",
+      "meta": "City University of Hong Kong · Internship Jun–Sep 2026 · Co-first author",
       "summary": "A controlled study with 60 participants exploring how visible self-repair in conversational AI affects users’ perceptions and behaviour.",
       "role": "Research Intern · Remote\nCo-first author",
       "org": "Studio for Narrative Spaces\nCity University of Hong Kong",
@@ -53,9 +53,10 @@
         ],
         [
           "Current stage",
-          "The manuscript has been submitted to CHI 2027."
+          "We are preparing the manuscript for submission to IJHCI."
         ]
       ],
+      "links": [{"name":"Watch video","url":"https://youtu.be/g4KuegpG-KI"}],
       "slug": "conversational-ai-self-repair"
     },
     {

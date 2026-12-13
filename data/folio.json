@@ -1,0 +1,223 @@
+[
+  {
+    "path": "design/the-ghost",
+    "name": "The Ghost",
+    "time": "Sep–Nov 2026",
+    "tags": "Motion interaction · Narrative game · Museum installation",
+    "cover": "cover1",
+    "hook": "Paddle through fog to help a ghost remember its life.",
+    "concept": "A small spirit wakes up at sea with no memory of who it is. Visitors steer with a physical paddle and reach into the story with their hands. A toy, a friend and a familiar house slowly reveal whose life they are piecing together.",
+    "chapters": [
+      {
+        "page": 1,
+        "title": "A boat in the museum",
+        "body": "Our KTH student team worked with Tekniska museet in Stockholm. On 30 October 2026, visitors in the Skogen exhibition took turns at the paddle while friends and family watched the journey unfold."
+      },
+      {
+        "page": 2,
+        "title": "Designing for a short visit",
+        "body": "How can a child who has just walked up to a screen know what to do? The familiar shape of a paddle suggests the first movement. A shared view lets people waiting for a turn follow the mystery."
+      },
+      {
+        "page": 3,
+        "title": "Two kinds of movement",
+        "body": "Rowing moves the boat between encounters. At a memory fragment, the player puts navigation aside and uses a hand gesture to interact. The change of pace gives each discovery a moment of its own."
+      },
+      {
+        "page": 4,
+        "title": "Inside the paddle",
+        "body": "A motion sensor and an ESP32 turn a physical stroke into input for the boat. We tested the controller alongside gesture recognition, checking whether visitors could move from rowing to handling memories."
+      },
+      {
+        "page": 5,
+        "title": "Following the lights",
+        "body": "Pools of light mark encounters across the water. As the spirit remembers a cat, a home and a favourite toy, its changing silhouette offers another clue to its identity."
+      },
+      {
+        "page": 6,
+        "title": "A shared ending",
+        "body": "The final encounter brings the earlier fragments together in a family memory. The exhibition photographs show the difference between the player’s view at the paddle and the audience’s view of the same scene."
+      }
+    ]
+  },
+  {
+    "path": "projects/pandas",
+    "name": "Her Care",
+    "time": "Oct 2023 – Jul 2024",
+    "tags": "Service design · Mixed reality · Patient–clinician communication",
+    "cover": "cover7",
+    "hook": "A shared 3D model for conversations about breast surgery.",
+    "concept": "Her Care pairs a mixed reality consultation with a mobile app. A patient and clinician can point to the same anatomy, explore what a procedure might change and return to questions after the appointment.",
+    "chapters": [
+      {
+        "page": 7,
+        "title": "What will change for me?",
+        "body": "The project began with a question about body image during breast cancer treatment. How can patients discuss changes to their bodies when a consultation already asks them to absorb so much information?"
+      },
+      {
+        "page": 8,
+        "title": "Mapping a consultation",
+        "body": "Interviews with patients and clinicians informed a journey map. It traces where questions arise, when a clinician is available and what a patient still needs to understand at home."
+      },
+      {
+        "page": 9,
+        "title": "Building a shared view",
+        "body": "The prototype connects interface controls to a 3D model. Camera controls change the viewing angle while material switches reveal different layers of anatomy."
+      },
+      {
+        "page": 10,
+        "title": "From a scan to a conversation",
+        "body": "In the proposed consultation, the clinician selects a case and opens the model. Switching between the surface and internal structures gives both people a precise place to point when a question comes up."
+      },
+      {
+        "page": 11,
+        "title": "After the appointment",
+        "body": "The walkthrough follows the discussion through treatment options and into a mobile summary. The app gives the patient a way to revisit the explanation in their own time."
+      }
+    ]
+  },
+  {
+    "path": "projects/pytorch",
+    "name": "Fungal Fusion",
+    "time": "Sep–Nov 2025",
+    "tags": "Two-player game · Gesture recognition · Arduino · TouchDesigner",
+    "cover": "cover12",
+    "hook": "Two players negotiate closeness through a living projection.",
+    "concept": "Each player embodies a fungal form. Hand gestures change how the two forms grow together on a textured surface. Inspired by symbiosis in lichen, the game asks how two people can move closer while keeping a boundary of their own.",
+    "chapters": [
+      {
+        "page": 12,
+        "title": "The dilemma of intimacy",
+        "body": "The starting point was a familiar tension between wanting company and fearing a loss of independence. A shared projection makes both players’ responses visible at once."
+      },
+      {
+        "page": 13,
+        "title": "Borrowing from lichen",
+        "body": "Research into symbiosis suggested a rule for the game. Each participant can influence the shared organism, but neither can determine the relationship alone."
+      },
+      {
+        "page": 14,
+        "title": "Testing the surface",
+        "body": "Gesture and fingerprint tests ran alongside experiments with projection materials. Playtesting raised a practical question about feedback. Could players tell which changes came from their own hands?"
+      },
+      {
+        "page": 15,
+        "title": "From a hand to a fungal form",
+        "body": "Arduino inputs and gesture recognition feed a TouchDesigner scene. Changes in colour, texture and movement make the relationship between the two forms visible."
+      },
+      {
+        "page": 16,
+        "title": "Reading the encounter",
+        "body": "Players enter through fingerprint interaction, try gestures together and see a final visual record. The result gives them something concrete to discuss about how they approached each other."
+      }
+    ]
+  },
+  {
+    "path": "design/erosion-of-order",
+    "name": "Erosion of Order",
+    "time": "Jun–Sep 2024",
+    "tags": "Speculative design · Installation art · Fluid dynamics · Arduino",
+    "cover": "cover17",
+    "hook": "A channel of coloured water makes hidden support visible.",
+    "concept": "Erosion of Order asks what happens when the people who sustain urban life are pushed to its margins. Light passes through a channel of coloured liquid. As the flow turns turbulent, the ordered pattern breaks apart in front of the viewer.",
+    "chapters": [
+      {
+        "page": 17,
+        "title": "Who holds a city together?",
+        "body": "The installation takes the experiences of blue-collar workers in China as its starting point. The apparent stability of a city depends on work that often goes unseen."
+      },
+      {
+        "page": 18,
+        "title": "Finding a material metaphor",
+        "body": "Interviews and survey material informed a series of fluid experiments. Early tests compared how coloured liquid disperses and how clearly a viewer can follow the change."
+      },
+      {
+        "page": 19,
+        "title": "Choreographing disruption",
+        "body": "A storyboard pairs changes in flow with lighting cues. The Arduino prototype coordinates the sequence so that viewers can see the transition as it happens."
+      },
+      {
+        "page": 20,
+        "title": "Watching the channel",
+        "body": "Under ultraviolet light, the currents cast moving traces on the surrounding surface. The final photographs show the apparatus alongside the shifting patterns it produces."
+      }
+    ]
+  },
+  {
+    "path": "research/conversational-ai-self-repair",
+    "name": "Visible Self-Repair",
+    "time": "Jun–Nov 2026",
+    "tags": "Human–AI interaction · Conversational agents · User study",
+    "cover": "cover21",
+    "hook": "What changes when an AI assistant visibly revises its words?",
+    "concept": "An assistant begins a reply, pauses and replaces a phrase while the reader watches. We designed these visible edits to explore whether people interpret a correction as care, uncertainty or a distraction from the task.",
+    "chapters": [
+      {
+        "page": 21,
+        "title": "Designing a believable repair",
+        "body": "A formative analysis of messaging conversations informed a set of edits, from softening a phrase to replacing a suggestion. The prototype reconstructs a draft so that the polished and visibly edited versions can end with the same reply."
+      },
+      {
+        "page": 22,
+        "title": "Two conversations, 60 participants",
+        "body": "Thirty participants per condition planned a trip and discussed a conflict. The timing-matched comparison helped separate visible editing from waiting. Warmth increased in both scenarios, while the trust benefit appeared in trip planning. Participants in the repair condition wrote fewer, longer turns."
+      }
+    ]
+  },
+  {
+    "path": "design/tiny-alchemists",
+    "name": "Tiny Alchemists",
+    "time": "Portfolio entry · Oct 2026",
+    "tags": "Cooperative play · Online multiplayer · 3D game",
+    "cover": "legacy0",
+    "hook": "Brew a cure together before the greenhouse fills with miasma.",
+    "concept": "One to four players become tiny homunculi in a greenhouse threatened by a spreading miasma. They have to invent a cure together. Every unfamiliar potion gives the group a choice about what to test and who will try it.",
+    "chapters": []
+  },
+  {
+    "path": "projects/new",
+    "name": "Sound Canyon",
+    "time": "Portfolio entry · Mar 2026",
+    "tags": "Virtual reality · Sound interaction · Game design",
+    "cover": "legacy1",
+    "hook": "Build a future city by listening to it.",
+    "concept": "In this VR game, the city starts as a collection of sounds. Players travel through a canyon, gather sounds they want to live with and assemble a personal vision of an urban soundscape.",
+    "chapters": [
+      {
+        "page": 0,
+        "title": "Listening as a design tool",
+        "body": "The canyon turns listening into a spatial activity. Moving through it gives each sound a location, so the player can associate a sound with the place where they found it.",
+        "image": "Process4_1"
+      },
+      {
+        "page": 0,
+        "title": "Composing a city",
+        "body": "Once the collected sounds play together, attention shifts from individual preferences to the character of a whole place. Which sounds still feel welcome when they share the same space?",
+        "image": "Display4_2"
+      }
+    ]
+  },
+  {
+    "path": "projects/scikit",
+    "name": "Bird Guarding",
+    "time": "Portfolio entry · Feb 2023 · Patent 2025",
+    "tags": "Product design · Kinetic facade · Mechanical engineering",
+    "cover": "legacy2",
+    "hook": "Make glass visible to birds with a moving textile facade.",
+    "concept": "A modular facade uses gears to twist fabric into changing openings. Repeating the units across a window introduces a visible pattern where birds might otherwise see an uninterrupted reflection of the sky.",
+    "chapters": [
+      {
+        "page": 0,
+        "title": "Testing the aperture",
+        "body": "The prototype photographs follow a single square of fabric through successive rotations. As its edges turn, folds gather towards the centre and change the size of the opening.",
+        "image": "Process_3_1"
+      },
+      {
+        "page": 0,
+        "title": "From module to facade",
+        "body": "Repeating the mechanism turns a small textile experiment into a facade system. The related Chinese design patent, Glass Window Facade Structure for Preventing Bird–Window Collisions, lists Yufan Huang as sole inventor (ZL 2024 3 0620185.0, 2025).",
+        "image": "Process_3_2"
+      }
+    ]
+  }
+]

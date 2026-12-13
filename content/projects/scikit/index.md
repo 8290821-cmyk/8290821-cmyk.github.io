@@ -1,7 +1,7 @@
 ---
 type: academic
 layout: project
-title: Bird guarding
+title: Bird Guarding
 date: 2023-02-19
 # 重点：在这里加上这一行
 share: false  
