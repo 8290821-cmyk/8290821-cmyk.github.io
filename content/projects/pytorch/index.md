@@ -2,8 +2,8 @@
 type: academic
 layout: project
 title: Fungal Fusion
-date: 2025-11-01
-project_period: Sep–Nov 2025
+date: 2024-11-01
+project_period: Sep–Nov 2024
 # 重点：在这里加上这一行
 share: false  
 # ------------------

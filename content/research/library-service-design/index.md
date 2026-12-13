@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Interpretation of the University Library New Intelligent Reading Space from the Perspective of Service Design",
+  "title": "Interpretation of the University Library New Intelligent Reading Space Based on the Perspective of Service Design",
   "type": "academic",
   "layout": "single",
   "paper": "library-service-design",

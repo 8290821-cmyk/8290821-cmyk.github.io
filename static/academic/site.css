@@ -17,8 +17,8 @@
 @media(min-width:1280px){.glow{width:71.5625vw;height:auto}.glow-purple{left:-27.65625%}.glow-yellow{left:57.96875%;width:29.84375vw}.glow-blue{left:54.453125%}.glow-lower{left:-22.34375%;width:74.140625vw}.glow-small{left:69.140625%;width:28.4375vw}.detail .glow-purple{left:-40.625%;top:-37.5vw}.detail .glow-yellow{left:66.40625%}.detail .glow-blue{left:70.3125%}}
 
 /* Portfolio */
-.projects .project-card{border:1px solid var(--line);border-radius:16px;background:#ffffffa8;display:flex;flex-direction:column}
-.projects .project-card:hover{border-color:var(--accent);box-shadow:0 12px 32px #37206012}
+.projects .project-card{border:1px solid var(--ink);border-radius:0;background:#ffffffa8;display:flex;flex-direction:column}
+.projects .project-card:hover{border-color:var(--accent)}
 .projects .project-image{display:block;aspect-ratio:2/1;height:auto;object-fit:cover}
 .projects .project-caption{flex:1;display:flex;flex-direction:column;align-items:flex-start}
 .projects .project-caption h3{margin:8px 0 4px;letter-spacing:-.03em}
@@ -32,7 +32,7 @@
 .folio-intro h2{margin:3px 0 10px}
 .folio-intro p{font-size:17px}
 .folio .keywords{font-size:14px;color:var(--muted)}
-.folio-cover,.board img{display:block;width:100%;height:auto;border-radius:12px}
+.folio-cover,.board img{display:block;width:100%;height:auto;border-radius:0}
 .folio .project-resources,.folio .paper-footer{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin:22px 0}
 .folio .paper-footer{justify-content:space-between}
 .folio section{border-top:1px solid var(--line);margin:44px 0;padding-top:30px}
@@ -41,8 +41,6 @@
 .chapter small{display:block;margin-bottom:8px}
 .chapter p{color:var(--muted)}
 .board{display:block;cursor:zoom-in}
-.board span{display:block;text-align:right;font-size:13px;font-weight:600;color:var(--accent);margin-top:8px}
-.board:hover span{text-decoration:underline}
 .folio section>.chapter:not(:first-child){margin-top:24px}
 @media(max-width:760px){
  .folio-intro,.chapter{grid-template-columns:1fr;gap:18px}
@@ -52,3 +50,25 @@
  .folio .paper-footer{gap:12px}
  .chapter h2{font-size:22px}
 }
+@media(min-width:761px){
+  .projects.content-section,.paper-main:has(.folio),body:has(.folio) .detail-header{
+    width:min(91%,1480px);max-width:none;margin-inline:auto
+  }
+  .projects .section-rule{width:100%;object-fit:fill}
+  .projects .project-grid{gap:clamp(20px,2vw,36px)}
+  .folio-intro,.chapter{grid-template-columns:36% 1fr;gap:5%}
+  .folio-intro p,.chapter p{max-width:76ch}
+}
+.projects .project-image{object-position:left center}
+.board{position:relative}
+.board::after{content:"＋";position:absolute;right:10px;bottom:10px;background:#111c;color:white;font:22px/34px Arial;text-align:center;width:34px;pointer-events:none}
+html:has(.viewer[open]){overflow:hidden}
+.viewer{background:#121116;color:white;border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;margin:0}
+.viewer[open]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+.viewer nav{min-width:0;display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid #444}
+.viewer nav span{margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.viewer button{background:transparent;color:inherit;border:1px solid #888;font:16px/36px Arial;min-width:38px;cursor:pointer}
+.viewer button:hover,.viewer button:focus-visible{background:white;color:black}
+.viewer div{overflow:auto;overscroll-behavior:contain;display:flex;cursor:grab;touch-action:pan-x pan-y pinch-zoom}
+.viewer div:active{cursor:grabbing}
+.viewer img{max-width:none;flex:none;height:auto;margin:auto;align-self:flex-start;user-select:none;pointer-events:none}

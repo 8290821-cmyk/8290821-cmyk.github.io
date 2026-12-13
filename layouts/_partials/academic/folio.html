@@ -8,7 +8,7 @@
     <h1>{{ .name }}</h1><p class="keywords">{{ .tags }}</p></div>
     <div><h2>Concept</h2><p>{{ .concept }}</p></div>
   </header>
-  <img class="folio-cover" src="{{ printf "folio/%s.webp" .cover | relURL }}" alt="{{ .name }} project artwork">
+  <a class="board cover-link" href="{{ printf "folio/%s.webp" .cover | relURL }}"><img class="folio-cover" src="{{ printf "folio/%s.webp" .cover | relURL }}" alt="{{ .name }} project artwork"></a>
   <div class="project-resources">
     {{ range $current.Params.links }}<a class="pill" href="{{ .url }}">{{ .name }} ↗</a>{{ end }}
     {{ with $current.Params.paper }}
@@ -22,12 +22,12 @@
     <section>
       <div class="chapter"><h2><small>{{ printf "%02d" (add $j 1) }}</small>{{ .title }}</h2><p>{{ .body }}</p></div>
       {{ if .page }}
-        <a class="board" href="{{ printf "folio/%d.webp" (int .page) | relURL }}" target="_blank" rel="noopener">
-          <img loading="lazy" width="2400" height="900" src="{{ printf "folio/%d-sm.webp" (int .page) | relURL }}" alt="{{ $case.name }} — {{ .title }}">
-          <span>View full size ↗</span>
+        <a class="board" href="{{ printf "folio/%d.webp" (int .page) | relURL }}">
+          <img loading="lazy" width="2400" height="900" decoding="async" src="{{ printf "folio/%d-sm.webp" (int .page) | relURL }}" alt="{{ $case.name }} — {{ .title }}">
+
         </a>
       {{ else }}
-        <a class="board" href="{{ printf "uploads/%s.png" .image | relURL }}"><img loading="lazy" src="{{ printf "uploads/%s.png" .image | relURL }}" alt="{{ .title }}"><span>View full size ↗</span></a>
+        <a class="board" href="{{ printf "uploads/%s.png" .image | relURL }}"><img loading="lazy" src="{{ printf "uploads/%s.png" .image | relURL }}" alt="{{ .title }}"></a>
       {{ end }}
     </section>
   {{ end }}

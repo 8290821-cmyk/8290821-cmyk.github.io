@@ -3,7 +3,7 @@
     {
       "id": "4477:53",
       "title": "Agent Politeness, Spatial Decision-Making, and Cognitive Load in VR",
-      "status": "IN PREPARATION",
+      "status": "HCII 2027 PROPOSAL SUBMITTED",
       "meta": "KTH Royal Institute of Technology · Jun 2026–Present",
       "summary": "How do embodied social agents’ politeness strategies influence spatial decisions and cognitive load in VR?",
       "role": "Research Intern",
@@ -16,7 +16,7 @@
         ],
         [
           "My contribution",
-          "I designed and developed a Unity-based VR experimental platform, implemented multi-stage agent requests and trial transitions, and integrated physiological recording with logs of trial events and participants’ spatial choices. I also lead experimental data collection and analysis."
+          "I co-developed the Unity VR platform for a within-subjects study. I implemented multi-stage agent requests, automated movement and event logging, and integrated post-trial questionnaires. I helped organise and run a pilot with 10 participants. I lead data collection and analysis across behavioural and physiological measures."
         ],
         [
           "Approach",
@@ -32,7 +32,7 @@
     {
       "id": "4477:54",
       "title": "Visible Self-Repair in Conversational AI Agents",
-      "status": "IN PREPARATION · IJHCI",
+      "status": "SUBMITTED TO IJHCI",
       "meta": "City University of Hong Kong · Internship Jun–Sep 2026 · Co-first author",
       "summary": "A controlled study with 60 participants exploring how visible self-repair in conversational AI affects users’ perceptions and behaviour.",
       "role": "Research Intern · Remote\nCo-first author",
@@ -53,7 +53,7 @@
         ],
         [
           "Current stage",
-          "We are preparing the manuscript for submission to IJHCI."
+          "We submitted the manuscript to the International Journal of Human–Computer Interaction (IJHCI)."
         ]
       ],
       "links": [{"name":"Watch video","url":"https://youtu.be/g4KuegpG-KI"}],
@@ -104,7 +104,7 @@
         ],
         [
           "Publication record",
-          "Chen, Y., Xu, M., Huang, Y., et al. (2025). Cooling performance of phase change ventilation clothing in construction work. Advanced Textile Technology, 33(7), 109–116."
+          "Chen, Y., Xiong, M., Huang, Y., & Zhang, Z. (2025). Cooling performance of phase change ventilation clothing in construction work. Advanced Textile Technology, 33(7), 109–116."
         ],
         [
           "Language",
@@ -122,7 +122,7 @@
     },
     {
       "id": "4477:57",
-      "title": "Interpretation of the University Library New Intelligent Reading Space from the Perspective of Service Design",
+      "title": "Interpretation of the University Library New Intelligent Reading Space Based on the Perspective of Service Design",
       "status": "PUBLISHED · 2025",
       "meta": "Theory and Practice of Contemporary Education · 17(4), 89–95 · In Chinese",
       "summary": "A service design perspective on new intelligent reading spaces in university libraries.",
@@ -136,7 +136,7 @@
         ],
         [
           "Publication record",
-          "Tao, C., Huang, Y., et al. (2025). Interpretation of the University Library New Intelligent Reading Space from the Perspective of Service Design. Theory and Practice of Contemporary Education, 17(4), 89–95."
+          "Cheng, T., & Huang, Y. (2025). Interpretation of the University Library New Intelligent Reading Space Based on the Perspective of Service Design. Theory and Practice of Contemporary Education, 17(4), 89–95."
         ],
         [
           "Language",
